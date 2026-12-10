@@ -51,8 +51,12 @@ nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.16);outline:none}
 .ph img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:10px 12px 0 rgba(0,0,0,.25)}
 .ph figcaption{font-size:14px;color:#dfe2ff;margin-top:12px;line-height:1.45}
 .ph b{display:block;color:#fff;font-size:16px}
-.lay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:end;margin-top:10px}
-.lay svg{display:block;width:100%;height:auto}
+.laycard{grid-column:1/-1}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:14px}
+.lbox{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:var(--soft);border-radius:8px;padding:14px}
+.lbox svg{display:block;width:100%;height:100%}
+.lay p{font-size:16px!important}
+@media(max-width:640px){.lay{grid-template-columns:minmax(0,1fr)}}
 .lay p{font-size:14px;color:var(--mut);margin:6px 0 0;line-height:1.45}
 .lay b{color:var(--ink)}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
@@ -193,7 +197,7 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mut);border-top:1px
 <div class="split" aria-label="成績比例：學科 15%，術科 85%"><div style="width:15%;background:var(--hot)">15%</div><div style="width:85%;background:var(--co)">術科 85%</div></div>
 <div class="card" style="margin-bottom:12px"><h3>學科・60 分鐘・紙筆畫卡</h3><p>題庫是「視覺傳達設計丙級技能檢定」學科題庫，另有不超過 15% 的延伸題或時事題。歷年每屆 50 題。</p></div>
 <div class="card"><h3>術科・240 分鐘・上機實作</h3><p>4 小時內完成繪圖、列印，並在座位上用雙面膠裱上黑色裱板，作品存進 USB 一起繳交。沒完成就不計分。115 年說明會表示輸出原則為兩張：「角色設計圖」和「角色搭配背景之完整畫面」，人物建議約佔畫面七成，直式或橫式依當天試題。</p></div>
-<div class="card" style="margin-top:12px"><h3>作品版面怎麼排</h3><div class="lay"><div><svg viewBox="0 0 120 160" role="img" aria-label="113、114 年版面：直式黑卡上下貼兩張橫式 A4"><rect width="120" height="160" rx="3" fill="#141414"/><rect x="16" y="16" width="88" height="62" fill="#fff"/><rect x="16" y="84" width="88" height="62" fill="#ff8a4f"/><text x="60" y="52" font-size="11" text-anchor="middle" fill="#666" font-family="sans-serif">角色</text><text x="60" y="120" font-size="11" text-anchor="middle" fill="#fff" font-family="sans-serif">場景</text></svg><p><b>113、114 年</b><br>橫式 A4 ×2，上下貼在直式 4K 黑卡，角色在上</p></div><div><svg viewBox="0 0 160 120" role="img" aria-label="115 年版面：橫式黑卡並排貼兩張直式 A4"><rect width="160" height="120" rx="3" fill="#141414"/><rect x="16" y="14" width="62" height="92" fill="#fff"/><rect x="82" y="14" width="62" height="92" fill="#ff8a4f"/><text x="47" y="64" font-size="11" text-anchor="middle" fill="#666" font-family="sans-serif">角色</text><text x="113" y="64" font-size="11" text-anchor="middle" fill="#fff" font-family="sans-serif">完整畫面</text></svg><p><b>115 年（今年題目）</b><br>直式 A4 ×2，並排貼在橫式 4K 黑卡，角色在左</p></div></div><p class="note">版面每年依試題說明，兩種都要練。</p></div>
+
 </div>
 <div>
 <h3 style="margin-top:8px">術科評分項目</h3>
@@ -207,6 +211,7 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mut);border-top:1px
 </div>
 <p class="note">藍色是「創意與技巧」80%，橘色是「設計要求與規格」20%。總分相同時，術科高者優先。</p>
 </div>
+<div class="card laycard"><h3>作品版面怎麼排</h3><div class="lay"><div><div class="lbox"><svg viewBox="0 0 120 160" role="img" aria-label="113、114 年版面：直式黑卡上下貼兩張橫式 A4"><rect width="120" height="160" rx="3" fill="#141414"/><rect x="16" y="16" width="88" height="62" fill="#fff"/><rect x="16" y="84" width="88" height="62" fill="#ff8a4f"/><text x="60" y="52" font-size="11" text-anchor="middle" fill="#666" font-family="sans-serif">角色</text><text x="60" y="120" font-size="11" text-anchor="middle" fill="#fff" font-family="sans-serif">場景</text></svg></div><p><b>113、114 年</b><br>橫式 A4 ×2，上下貼在直式 4K 黑卡，角色在上</p></div><div><div class="lbox"><svg viewBox="0 0 160 120" role="img" aria-label="115 年版面：橫式黑卡並排貼兩張直式 A4"><rect width="160" height="120" rx="3" fill="#141414"/><rect x="16" y="14" width="62" height="92" fill="#fff"/><rect x="82" y="14" width="62" height="92" fill="#ff8a4f"/><text x="47" y="64" font-size="11" text-anchor="middle" fill="#666" font-family="sans-serif">角色</text><text x="113" y="64" font-size="11" text-anchor="middle" fill="#fff" font-family="sans-serif">完整畫面</text></svg></div><p><b>115 年（今年題目）</b><br>直式 A4 ×2，並排貼在橫式 4K 黑卡，角色在左</p></div></div><p class="note">版面每年依試題說明，兩種都要練。</p></div>
 </div></section>
 
 <section id="dates" class="band"><div class="in two">
